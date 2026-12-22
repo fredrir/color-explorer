@@ -1,0 +1,13 @@
+[package]
+name = "color-engine-wasm"
+edition = "2024"
+version.workspace = true
+
+[lib]
+crate-type = ["cdylib"]
+
+[dependencies]
+color-engine = { path = "../color-engine", features = ["tsify"] }
+serde = "1.0.230"
+tsify = "0.5.8"
+wasm-bindgen = "0.2.130"

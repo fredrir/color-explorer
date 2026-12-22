@@ -34,6 +34,7 @@ export default defineConfig({
   clearScreen: false,
   server: {
     port: 1444,
+    strictPort: true,
     host: host || false,
     ...(host ? { hmr: { protocol: "ws", host, port: 1445 } } : {}),
     watch: {

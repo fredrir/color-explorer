@@ -1,5 +1,5 @@
 import "../mobx.config";
-import { App } from "./app";
+import { initEngine } from "@api/engine";
 import "./index.css";
 
 import { StrictMode } from "react";
@@ -9,6 +9,14 @@ const rootElement = document.getElementById("root");
 if (!rootElement) {
   throw new Error("missing #root element");
 }
+
+// stores call the engine while their modules load
+await initEngine();
+const [{ App }, { startSession }] = await Promise.all([
+  import("./app"),
+  import("@lib/session"),
+]);
+await startSession();
 
 createRoot(rootElement).render(
   <StrictMode>

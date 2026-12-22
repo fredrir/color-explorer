@@ -4,19 +4,29 @@
   "version": "0.1.0",
   "type": "module",
   "scripts": {
-    "dev": "vite",
-    "build": "tsc && vite build",
+    "wasm": "wasm-pack build crates/color-engine-wasm --target web --out-dir pkg",
+    "dev": "bun run wasm && vite",
+    "build": "bun run wasm && tsc && vite build",
     "preview": "vite preview",
+    "typecheck": "tsc",
+    "lint": "oxlint",
     "format": "prettier --write --log-level warn .",
+    "test": "cargo test -p color-engine",
     "tauri": "tauri"
   },
   "dependencies": {
+    "@base-ui/react": "1.10.0",
     "@tauri-apps/api": "^2",
-    "@tauri-apps/plugin-opener": "^2",
+    "@tauri-apps/plugin-clipboard-manager": "^2.5.0",
+    "@tauri-apps/plugin-store": "^2.5.1",
+    "class-variance-authority": "0.7.1",
+    "cn": "0.5.2",
+    "lucide-react": "1.95.0",
     "mobx": "7.1.8",
     "mobx-react": "10.0.4",
     "react": "19.3.1",
     "react-dom": "19.3.1",
+    "valibot": "1.6.0",
     "vite": "8.4.5"
   },
   "devDependencies": {

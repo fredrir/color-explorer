@@ -22,3 +22,13 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+macos-tahoe/
+macos-tahoe.conf
+
+# Rust
+/target
+/crates/color-engine-wasm/pkg
+
+# Tooling
+/.playwright-mcp

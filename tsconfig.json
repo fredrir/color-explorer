@@ -2,13 +2,13 @@
   "compilerOptions": {
     "paths": {
       "@api/*": [
-        "./src/schemas/*"
+        "./src/api/*"
       ],
       "@lib/*": [
-        "./src/schemas/*"
+        "./src/lib/*"
       ],
       "@components/*": [
-        "./src/schemas/*"
+        "./src/components/*"
       ],
     },
     "target": "esnext",

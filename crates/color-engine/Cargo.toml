@@ -1,0 +1,13 @@
+[package]
+name = "color-engine"
+edition = "2024"
+version.workspace = true
+
+[features]
+tsify = ["dep:tsify", "dep:wasm-bindgen"]
+
+[dependencies]
+color = "0.3.3"
+serde = { version = "1.0.230", features = ["derive"] }
+tsify = { version = "0.5.8", optional = true }
+wasm-bindgen = { version = "0.2.130", optional = true }

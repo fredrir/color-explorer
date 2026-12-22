@@ -4,7 +4,15 @@
   "description": "Capability for the main window",
   "windows": ["main"],
   "permissions": [
-    "core:default",
-    "opener:default"
+    "core:event:allow-listen",
+    "core:menu:allow-new",
+    "core:menu:allow-popup",
+    "core:resources:allow-close",
+    "core:window:allow-internal-toggle-maximize",
+    "core:window:allow-start-dragging",
+    "clipboard-manager:allow-write-text",
+    "store:allow-get",
+    "store:allow-load",
+    "store:allow-set"
   ]
 }
