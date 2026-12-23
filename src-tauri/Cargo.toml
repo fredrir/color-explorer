@@ -8,11 +8,11 @@ edition.workspace = true
 name = "color_explorer_lib"
 
 [build-dependencies]
-tauri-build = "2.8.1"
+tauri-build = { version = "2.8.1", features = [] }
 
 [dependencies]
 color-engine = { path = "../crates/color-engine" }
-tauri = "2.13.1"
+tauri = { version = "2.13.1", features = [] }
 tauri-plugin-clipboard-manager = "2.5.0"
 tauri-plugin-store = "2.5.1"
 

@@ -32,3 +32,5 @@ macos-tahoe.conf
 
 # Tooling
 /.playwright-mcp
+
+design/
