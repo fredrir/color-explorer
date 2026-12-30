@@ -26,12 +26,12 @@ const Specimens = observer(function Specimens() {
 export const SamplesView = observer(function SamplesView() {
   return (
     <div className="flex h-full flex-col pt-toolbar">
-      <div className="px-6 pt-4 pb-5">
+      <div className="px-stage-inset pt-4 pb-5">
         <SamplesControls />
       </div>
       <div
         key={samplesStore.category}
-        className="min-h-0 flex-1 overflow-y-auto px-6 pb-6"
+        className="min-h-0 flex-1 overflow-y-auto px-stage-inset pb-6"
       >
         <div className="@container flex flex-col gap-8">
           <Specimens />

@@ -9,6 +9,7 @@ const MENU_ACTIONS = [
   "redo",
   "pick",
   "save",
+  "vary-harmonies",
   "copy-hex",
   "copy-rgb",
   "copy-hsl",

@@ -11,7 +11,7 @@ export const ColorHistory = observer(function ColorHistory() {
   if (swatches.length === 0) return null;
 
   return (
-    <section className="mt-auto flex flex-col gap-2 px-4 pb-4">
+    <section className="mt-auto flex flex-col gap-2 px-inspector-inset pb-4">
       <Separator className="mb-1" />
       <SectionHeader>Recent</SectionHeader>
       <div

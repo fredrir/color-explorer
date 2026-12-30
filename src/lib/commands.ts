@@ -4,6 +4,7 @@ import { action } from "mobx";
 
 import { clipboardStore } from "./stores/clipboard-store";
 import { colorStore } from "./stores/color-store";
+import { harmonyStore } from "./stores/harmony-store";
 import { hexDraftStore } from "./stores/hex-draft-store";
 import { pickerStore } from "./stores/picker-store";
 import { savedStore } from "./stores/saved-store";
@@ -24,6 +25,9 @@ export const commands: Record<MenuAction, () => void> = {
     void pickerStore.pick();
   },
   save: () => savedStore.addActive(),
+  "vary-harmonies": () => {
+    if (uiStore.view === "harmony") harmonyStore.vary();
+  },
   "copy-hex": () => copyActive("hex"),
   "copy-rgb": () => copyActive("rgb"),
   "copy-hsl": () => copyActive("hsl"),

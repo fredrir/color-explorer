@@ -69,7 +69,7 @@ export function SegmentedControl<Value extends string>({
           <Radio.Root
             key={segment.value}
             value={segment.value}
-            className="relative flex items-center justify-center rounded-full px-2 font-medium text-label-secondary transition-colors hover:text-label data-checked:text-label"
+            className="relative flex items-center justify-center rounded-full px-segment font-medium text-label-secondary transition-colors hover:text-label data-checked:text-label"
           >
             {segment.label}
           </Radio.Root>

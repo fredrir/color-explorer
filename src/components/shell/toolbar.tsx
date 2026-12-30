@@ -19,7 +19,7 @@ export function Toolbar({ leading, center, trailing }: ToolbarProps) {
       </div>
       {center}
       <div className="flex-1" />
-      <div className="flex w-inspector shrink-0 items-center justify-end gap-2 px-2">
+      <div className="flex w-inspector shrink-0 items-center justify-end gap-2 px-2 compact:w-auto">
         {trailing}
       </div>
     </header>

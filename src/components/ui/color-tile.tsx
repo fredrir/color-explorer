@@ -8,8 +8,8 @@ const colorTileVariants = cva(
   {
     variants: {
       size: {
-        md: "size-9 rounded-tile shadow-edge outline-offset-2 hover:outline-2 hover:outline-label-tertiary focus-visible:outline-3 aria-pressed:outline-2 aria-pressed:outline-label",
-        fill: "flex h-full min-w-0 flex-1 items-end p-3 -outline-offset-2 outline-swatch-ink hover:outline-2 focus-visible:outline-3 aria-pressed:outline-2",
+        md: "aspect-square w-full rounded-tile shadow-edge outline-offset-2 hover:outline-2 hover:outline-label-tertiary focus-visible:outline-3 aria-pressed:outline-2 aria-pressed:outline-label",
+        fill: "flex h-full min-w-0 flex-1 -outline-offset-2 outline-swatch-ink hover:outline-2 focus-visible:outline-3 aria-pressed:outline-2",
       },
     },
     defaultVariants: { size: "md" },

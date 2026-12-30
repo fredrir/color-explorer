@@ -43,8 +43,8 @@ pub fn scale(color: Ts<Oklch>) -> Fallible<Vec<Ts<ScaleStep>>> {
 }
 
 #[wasm_bindgen]
-pub fn harmonies(color: Ts<Oklch>) -> Fallible<Vec<Ts<Harmony>>> {
-    into_ts_list(&color_engine::harmonies(color.to_rust()?))
+pub fn harmonies(color: Ts<Oklch>, variation: Option<u32>) -> Fallible<Vec<Ts<Harmony>>> {
+    into_ts_list(&color_engine::harmonies(color.to_rust()?, variation))
 }
 
 #[wasm_bindgen]

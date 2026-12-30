@@ -30,6 +30,7 @@ const HISTORY: &[Action] = &[
 const COLOR: &[Action] = &[
     action("pick", "Pick from Screen", "CmdOrCtrl+Shift+P"),
     action("save", "Save Color", "CmdOrCtrl+S"),
+    action("vary-harmonies", "Vary Harmonies", "CmdOrCtrl+R"),
 ];
 
 const COPY: &[Action] = &[

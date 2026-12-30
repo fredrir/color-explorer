@@ -11,3 +11,6 @@ color-engine = { path = "../color-engine", features = ["tsify"] }
 serde = "1.0.230"
 tsify = "0.5.8"
 wasm-bindgen = "0.2.130"
+
+[package.metadata.wasm-pack.profile.release]
+wasm-opt = ["-O", "--enable-bulk-memory", "--enable-nontrapping-float-to-int"]

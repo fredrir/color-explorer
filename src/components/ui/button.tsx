@@ -12,7 +12,7 @@ const buttonVariants = cva(
           "h-7 gap-1.5 bg-fill px-3.5 font-medium hover:bg-fill-hover active:bg-fill-active",
         icon: "size-8 text-label-secondary *:size-4 hover:bg-fill-hover hover:text-label active:bg-fill-active",
         toolbar:
-          "h-7 w-9 text-label *:size-4 hover:bg-fill active:bg-fill-active aria-pressed:*:fill-current",
+          "h-7 w-9 text-label *:size-4 hover:bg-fill active:bg-fill-active aria-pressed:*:fill-current compact:w-8",
       },
     },
     defaultVariants: { variant: "regular" },

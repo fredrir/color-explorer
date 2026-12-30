@@ -9,13 +9,13 @@ export const Stage = observer(function Stage() {
   return (
     <main
       data-layout={layout}
-      className="relative min-w-0 flex-1 overflow-hidden border-r border-separator bg-window"
+      className="relative min-w-0 flex-1 overflow-hidden border-r border-separator bg-window compact:border-r-0"
     >
       <div
         key={uiStore.view}
         className={cn(
           "absolute inset-0",
-          layout === "padded" && "top-toolbar overflow-y-auto p-6",
+          layout === "padded" && "top-toolbar overflow-y-auto p-stage-inset",
         )}
       >
         <Component />

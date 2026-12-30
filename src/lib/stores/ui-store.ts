@@ -12,10 +12,16 @@ export type ViewId = (typeof viewIds)[number];
 
 class UiStore {
   @observable accessor view: ViewId = "solid";
+  @observable accessor inspectorOpen = false;
 
   @action
   setView(id: ViewId) {
     this.view = id;
+  }
+
+  @action
+  toggleInspector() {
+    this.inspectorOpen = !this.inspectorOpen;
   }
 }
 

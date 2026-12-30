@@ -7,7 +7,7 @@
         "title": "Color Explorer",
         "width": 1120,
         "height": 720,
-        "minWidth": 820,
+        "minWidth": 500,
         "minHeight": 560,
         "titleBarStyle": "Overlay",
         "hiddenTitle": true,
