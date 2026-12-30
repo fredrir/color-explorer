@@ -1,4 +1,5 @@
 import { copyText } from "@api/native";
+import { clipboardHex } from "@lib/clipboard-hex";
 import { action, observable } from "mobx";
 
 const COPIED_FEEDBACK_MS = 1200;
@@ -9,7 +10,7 @@ class ClipboardStore {
 
   async copy(text: string) {
     try {
-      await copyText(text);
+      await copyText(clipboardHex(text));
     } catch (error) {
       console.error("copy failed", error);
       return;
